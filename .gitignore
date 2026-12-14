@@ -7,3 +7,10 @@ work
 *.log
 .vercel
 *.tsbuildinfo
+
+# Private client feedback and local deployment notes
+docs/
+FEEDBACK_*.md
+USA_PAGE_FEEDBACK.md
+CURSOR_HANDOFF.md
+DEPLOYMENT_TARGET.md
